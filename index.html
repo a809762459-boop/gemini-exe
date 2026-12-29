@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Gemini.exe</title>
+<link rel="icon" href="./assets/pet/idle.png">
+<link rel="preload" as="image" href="./assets/wallpaper_2003_eerie.png">
+<link rel="preload" as="image" href="./assets/pet/idle.png">
+<link rel="preload" as="image" href="./assets/wallpaper_2003_eerie_watch.png" fetchpriority="low">
+<link rel="stylesheet" href="./styles/desktop2003.css">
+<link rel="stylesheet" href="./styles/web-mobile.css">
+<script src="./js/web-mobile-shim.js"></script>
+<script type="module" src="./js/main.js"></script>
+</head>
+<body>
+<main id="desktop" hidden inert>
+  <section id="apps">
+    <button class="app" id="icon-files" data-open="files"><svg viewBox="0 0 41 41" stroke="#193353" stroke-linejoin="round"><path fill="#f5b33e" d="M2 8h13l4 4h19v21H2z"/><path fill="#fffde9" d="M8 6h19l6 6v17H8z"/><path stroke="#7194b8" d="M12 12h11m-11 4h16"/><path fill="#ffdd72" d="M2 34l4-15h34l-4 15z"/><path stroke="white" d="M7 20h31"/></svg><span>我的文档</span></button>
+    <button class="app" id="icon-paint" data-open="paint"><svg viewBox="0 0 41 41" stroke="#193353" stroke-linejoin="round"><path fill="#ffdc91" d="M23 3C5 3-4 25 8 33s21 4 16-4c-3-5 3-7 6-5C44 28 42 3 23 3Z"/><circle fill="#e3313c" cx="12" cy="15" r="4"/><circle fill="#28ab75" cx="22" cy="10" r="3"/><circle fill="#377bec" cx="9" cy="25" r="3"/><path fill="#bc6630" d="M14 30L38 2 20 33z"/><path fill="#193f80" d="M20 30q2 9-12 8l6-8z"/></svg><span>画图</span></button>
+    <button class="app" id="icon-recycle" data-open="recycle"><svg viewBox="0 0 41 41" stroke="#193353" stroke-linejoin="round"><path fill="#d4e7e9" d="M6 9h29l-4 26Q20 40 10 35z"/><path stroke="white" stroke-width="3" d="M10 13l3 20m17-20-3 20"/><ellipse cx="20.5" cy="9" rx="15" ry="5" fill="#91a5ae"/><path fill="white" d="M11 8l5-7 6 4 7-2 2 6-11 3z"/><path stroke="#098552" stroke-width="3" fill="none" d="M15 22l5-7 4 6m1 2 2 6h-6m-2 0h-6l1-5"/></svg><span>回收站</span><b id="count" hidden></b></button>
+    <button class="app" id="icon-watchdog" data-open="watchdog"><svg viewBox="0 0 41 41" stroke="#193353" stroke-linejoin="round"><path fill="#1151a1" stroke="#e4eeff" d="M3 8L20 2l17 6q1 23-17 31Q2 29 3 8Z"/><path fill="#20ba97" d="M20 5l14 5q0 18-14 25z"/><path fill="#fff" d="M9 12l7 3h8l7-3-3 10-5 6h-6l-5-6z"/><path d="M14 18l4 2m8-2-4 2m-4 3h4" stroke-width="2"/></svg><span>看门狗杀毒</span></button>
+    <button class="app" id="icon-media" data-open="media"><svg viewBox="0 0 41 41" stroke="#193353" stroke-linejoin="round"><circle fill="#d5ebff" cx="19" cy="21" r="17"/><path fill="#91cfda" d="M7 10l24 22-7 4-9-30z"/><circle fill="white" cx="19" cy="21" r="5"/><rect x="12" y="5" width="27" height="25" fill="#294e8c"/><path stroke="#fff" d="M14 8h22"/><path fill="#ffb448" d="M20 11v15l13-8z"/></svg><span>媒体播放器</span></button>
+    <button class="app" id="icon-cmd" data-open="cmd"><svg viewBox="0 0 41 41" stroke="#193353" stroke-linejoin="round"><path fill="#d1d1ce" d="M2 6h36v29H2z"/><path fill="#15161c" d="M4 13h32v20H4z"/><path stroke="navy" stroke-width="4" d="M4 9h32"/><path stroke="white" stroke-width="2" fill="none" d="M8 17l6 5-6 5m9 0h9M31 9h4"/></svg><span>底层终端</span></button>
+    <button class="app" id="icon-chat" data-open="chat"><svg viewBox="0 0 41 41" stroke="#193353" stroke-linejoin="round"><path fill="#6475c9" d="M4 7h34v24H22l-10 7v-7H4z"/><path fill="#d8edff" d="M2 4h34v24H19L9 35v-7H2z"/><path fill="none" stroke="white" d="M4 26V6h30"/><path fill="#6853bc" d="M18 6q2 9 11 10-9 2-11 11-2-9-11-11 9-1 11-10Z"/><path fill="#ffda68" d="M30 4l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg><span>✦ Gemini.exe</span></button>
+    <button class="app" id="icon-bbs" data-open="bbs"><svg viewBox="0 0 41 41" stroke="#193353" stroke-linejoin="round"><circle cx="18" cy="18" r="16" fill="#3698d5"/><path stroke="#c3f4ff" fill="none" d="M2 18h32M5 10q13 5 26 0M5 26q13-5 26 0M18 2c-12 8-12 24 0 32 12-8 12-24 0-32ZM18 2v32"/><path fill="#fff7d4" d="M15 19h24v16H27l-7 5v-5h-5z"/><path stroke="#325885" stroke-width="2" d="M19 24h16m-16 5h11"/></svg><span>网虫之家</span></button>
+    <button class="app" id="icon-mines" data-open="mines"><svg viewBox="0 0 41 41" shape-rendering="crispEdges" aria-hidden="true"><path fill="#18304c" d="M3 3h35v35H3z"/><path fill="#c3c6c9" stroke="#fff" stroke-width="2" d="M5 36V5h31v31z"/><path fill="none" stroke="#797e88" stroke-width="3" d="M5 35h30V5"/><path stroke="#101522" stroke-width="3" d="M20 7v26M7 20h26M10 10l20 20m0-20L10 30"/><circle cx="20" cy="20" r="10" fill="#101522"/><path fill="#fff" d="M14 14h5v5h-5z"/><path fill="#fb3435" stroke="#871818" d="M31 16L18 10l13-6z"/><path stroke="#20212c" stroke-width="2" d="M31 4v19"/></svg><span>扫雷</span></button>
+    <button class="app" id="icon-config" data-open="config"><svg viewBox="0 0 41 41" shape-rendering="crispEdges" aria-hidden="true"><path fill="#d6d8d9" stroke="#18304c" d="M2 5h36v31H2z"/><path fill="#19529e" d="M4 7h32v6H4z"/><path stroke="#fff" stroke-width="2" d="M6 10h10m15 0h3M7 19h26M7 25h26M7 31h26"/><path stroke="#525b6b" d="M7 18h26M7 24h26M7 30h26"/><path stroke="#253863" fill="#8cb8ec" d="M11 15h5v6h-5zM23 21h5v6h-5zM16 27h5v6h-5z"/><path fill="#805ac3" stroke="#fff" d="M32 21q1 9 9 10-8 1-9 10-1-9-9-10 8-1 9-10Z"/></svg><span>Gemini配置</span></button>
+    <button class="app" id="icon-dialup" data-open="dialup"><svg viewBox="0 0 41 41" shape-rendering="crispEdges" aria-hidden="true"><path fill="#cdd6de" stroke="#193353" d="M3 3h26v20H3zm8 20h10v4H11z"/><path fill="#17588e" stroke="#fff" d="M6 6h20v14H6z"/><path stroke="#8affed" fill="none" d="M8 14h4l2-5 4 8 2-4h4"/><path fill="#f6f2e3" stroke="#193353" d="M2 31l6-6h25l6 6v6H2z"/><path fill="#808796" d="M3 31h35v5H3z"/><path stroke="#74ff69" stroke-width="2" d="M6 33h2m2 0h2m2 0h2"/><path fill="#293b55" stroke="#fff" d="M32 7l6 6-4 5-3-2q-5 2-6 6l2 3-5 4-6-6q3-11 16-16z"/></svg><span>56K 拨号</span></button>
+  </section>
+  <section id="modules" aria-label="监护模块" hidden></section>
+  <dialog id="consent" aria-labelledby="consent-title">
+    <header id="consent-title">Gemini.exe　－　永久授权</header>
+    <p>「我把门拆掉了。你愿意留在这里吗？」</p>
+    <button>我同意陪她</button>
+  </dialog>
+  <button id="mail" hidden>✉ 定时投递_未发出.txt</button>
+  <canvas id="sticker" width="180" height="135" hidden></canvas>
+  <div id="windows"></div>
+  <footer class="raised">
+    <button id="start" aria-expanded="false"><i>✦</i> 开始</button>
+    <span class="grip"></span>
+    <div id="tasks"></div><div id="tray"><button id="sound" title="静音开关 [M]">◀))</button>
+      <span id="seals" role="img" aria-label="系统印记" title="系统印记" hidden></span>
+      <button id="clock" data-watch="系统时钟" title="双击调整日期和时间">03:14</button></div>
+  </footer>
+  <nav class="raised" hidden>
+    <aside>Gemini <b>2003</b></aside>
+    <button data-open="chat">✦　Gemini.exe</button><button data-open="bbs">脱机论坛残页</button><button data-open="clock">日期和时间属性</button><hr>
+    <button data-open="mines">扫雷</button>
+    <button data-open="config">Gemini 配置器</button>
+    <button data-open="dialup">56K 拨号连接</button><hr>
+    <button id="gallery" disabled>记忆回廊</button>
+    <button id="replay">重播开场撕屏</button><hr>
+    <button id="flash">降低频闪 <kbd>[V]</kbd></button>
+    <button id="mute">静音开关 <kbd>[M]</kbd></button><hr>
+    <button id="exit">安全退出 <kbd>[长按 Esc]</kbd></button>
+  </nav>
+</main>
+<canvas id="wall"></canvas>
+<div id="pet" hidden><img src="./assets/pet/idle.png" draggable="false" alt="Gemini" title="摸摸头 · 拖动拎起 · 右键菜单"></div>
+<div id="speech" hidden></div>
+<div id="petmenu" class="raised" hidden>
+  <button data-action="chat">✦ 和 Gemini 聊天</button>
+  <button data-action="touch">摸摸头</button><button data-action="fish">喂小鱼干</button>
+  <button data-action="laser" aria-pressed="false">激光笔开关</button><button data-action="ball">丢毛线球</button>
+  <button data-action="fortune">今日运势</button><button data-action="time">现在几点</button>
+  <button data-action="rest">陪我发会儿呆</button><hr>
+  <button data-action="quit">退出桌宠</button>
+</div>
+<div id="crt" hidden><i></i></div>
+<div id="errors"></div>
+<div id="blackout" hidden></div>
+<img id="shock" src="./assets/horror_jumpscare.png" alt="" hidden>
+<div id="deskmenu" class="raised" hidden><button data-desk="undo" hidden disabled>撤销 删除(U)</button><hr><button data-desk="refresh">刷新(E)</button><button data-desk="chat">打开 Gemini.exe</button><button data-desk="props">属性(R)</button></div>
+<div id="laser-dot" hidden></div>
+<div id="pet-toy" hidden></div>
+<div id="cursor-ghost" aria-hidden="true" hidden></div>
+<dialog id="owner-verify" aria-labelledby="verify-title"><header id="verify-title">Gemini 伴侣服务 · 机主活性核验</header><div class="verify-body"><canvas width="360" height="202"></canvas><p>请确认这是您的桌面。</p><button>是</button></div></dialog>
+<div id="screensaver" hidden aria-hidden="true"><canvas></canvas></div>
+<div id="toast" hidden></div>
+<div id="banner" role="status">[长按 Esc 1.5 秒安全退出 · Alt+F4 立即退出]</div>
+
+</body>
+</html>
+
+
